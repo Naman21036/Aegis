@@ -1,0 +1,387 @@
+{
+  "version": "1.0.0-synthetic",
+  "description": "Synthetic evaluation corpus for DPDP Shield Phase 2 (EN, HI, Hinglish). No real personal data.",
+  "samples": [
+    {
+      "id": "en-01",
+      "language": "en",
+      "text": "My Aadhaar number is 2345 6789 0124 and my PAN is ABCPK1234F.",
+      "entities": [
+        {
+          "entity_type": "AADHAAR",
+          "start": 21,
+          "end": 35
+        },
+        {
+          "entity_type": "PAN",
+          "start": 50,
+          "end": 60
+        }
+      ]
+    },
+    {
+      "id": "en-02",
+      "language": "en",
+      "text": "My name is Rahul Sharma and I live in Jaipur.",
+      "entities": [
+        {
+          "entity_type": "PERSON",
+          "start": 11,
+          "end": 23
+        },
+        {
+          "entity_type": "LOCATION",
+          "start": 38,
+          "end": 44
+        }
+      ]
+    },
+    {
+      "id": "en-03",
+      "language": "en",
+      "text": "Contact me at +91 98765 43210 or rahul.demo@example.com.",
+      "entities": [
+        {
+          "entity_type": "PHONE",
+          "start": 14,
+          "end": 29
+        },
+        {
+          "entity_type": "EMAIL",
+          "start": 33,
+          "end": 55
+        }
+      ]
+    },
+    {
+      "id": "en-04",
+      "language": "en",
+      "text": "Pay using UPI ID anita.verma@okhdfcbank or IFSC SBIN0001234.",
+      "entities": [
+        {
+          "entity_type": "UPI",
+          "start": 17,
+          "end": 39
+        },
+        {
+          "entity_type": "IFSC",
+          "start": 48,
+          "end": 59
+        }
+      ]
+    },
+    {
+      "id": "en-05",
+      "language": "en",
+      "text": "My bank account number is 12345678901234 and DOB is 15/08/1994.",
+      "entities": [
+        {
+          "entity_type": "BANK_ACCOUNT",
+          "start": 26,
+          "end": 40
+        },
+        {
+          "entity_type": "DOB",
+          "start": 52,
+          "end": 62
+        }
+      ]
+    },
+    {
+      "id": "en-06",
+      "language": "en",
+      "text": "Passport number K1234567 and Voter ID ABC1234567 issued in Mumbai.",
+      "entities": [
+        {
+          "entity_type": "PASSPORT",
+          "start": 16,
+          "end": 24
+        },
+        {
+          "entity_type": "VOTER_ID",
+          "start": 38,
+          "end": 48
+        },
+        {
+          "entity_type": "LOCATION",
+          "start": 59,
+          "end": 65
+        }
+      ]
+    },
+    {
+      "id": "en-07",
+      "language": "en",
+      "text": "Address: 42 MG Road, Pune, PIN code 411001.",
+      "entities": [
+        {
+          "entity_type": "ADDRESS",
+          "start": 9,
+          "end": 42
+        },
+        {
+          "entity_type": "LOCATION",
+          "start": 21,
+          "end": 25
+        },
+        {
+          "entity_type": "PIN_CODE",
+          "start": 36,
+          "end": 42
+        }
+      ]
+    },
+    {
+      "id": "en-08",
+      "language": "en",
+      "text": "Aadhaar 3456-7890-1238 verified locally for format only.",
+      "entities": [
+        {
+          "entity_type": "AADHAAR",
+          "start": 8,
+          "end": 22
+        }
+      ]
+    },
+    {
+      "id": "en-09",
+      "language": "en",
+      "text": "Email test_user@example.in and mobile 09812345678.",
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "start": 6,
+          "end": 26
+        },
+        {
+          "entity_type": "PHONE",
+          "start": 38,
+          "end": 49
+        }
+      ]
+    },
+    {
+      "id": "en-10",
+      "language": "en",
+      "text": "My name is Priya Nair, residing in Bengaluru.",
+      "entities": [
+        {
+          "entity_type": "PERSON",
+          "start": 11,
+          "end": 21
+        },
+        {
+          "entity_type": "LOCATION",
+          "start": 35,
+          "end": 44
+        }
+      ]
+    },
+    {
+      "id": "en-neg-01",
+      "language": "en",
+      "text": "The invoice total is 123456 for order 99887766554433.",
+      "entities": []
+    },
+    {
+      "id": "en-neg-02",
+      "language": "en",
+      "text": "Python 3.12 released on 2024-10-01 improved typing.",
+      "entities": []
+    },
+    {
+      "id": "en-neg-03",
+      "language": "en",
+      "text": "Invalid Aadhaar 1234 5678 9012 and repeated 999999999999.",
+      "entities": []
+    },
+    {
+      "id": "en-neg-04",
+      "language": "en",
+      "text": "Product SKU AB123456 and version 2.4.1 are ready.",
+      "entities": []
+    },
+    {
+      "id": "hi-01",
+      "language": "hi",
+      "text": "मेरा नाम राहुल शर्मा है और मेरा आधार नंबर 2345 6789 0124 है।",
+      "entities": [
+        {
+          "entity_type": "PERSON",
+          "start": 9,
+          "end": 20
+        },
+        {
+          "entity_type": "AADHAAR",
+          "start": 42,
+          "end": 56
+        }
+      ]
+    },
+    {
+      "id": "hi-02",
+      "language": "hi",
+      "text": "मेरा पैन नंबर ABCDE1234F है और मैं जयपुर में रहता हूँ।",
+      "entities": [
+        {
+          "entity_type": "PAN",
+          "start": 14,
+          "end": 24
+        },
+        {
+          "entity_type": "LOCATION",
+          "start": 35,
+          "end": 40
+        }
+      ]
+    },
+    {
+      "id": "hi-03",
+      "language": "hi",
+      "text": "मेरा मोबाइल नंबर 9876543210 है।",
+      "entities": [
+        {
+          "entity_type": "PHONE",
+          "start": 17,
+          "end": 27
+        }
+      ]
+    },
+    {
+      "id": "hi-04",
+      "language": "hi",
+      "text": "मेरा खाता संख्या 12345678901234 और आईएफएससी HDFC0001234 है।",
+      "entities": [
+        {
+          "entity_type": "BANK_ACCOUNT",
+          "start": 17,
+          "end": 31
+        },
+        {
+          "entity_type": "IFSC",
+          "start": 44,
+          "end": 55
+        }
+      ]
+    },
+    {
+      "id": "hi-05",
+      "language": "hi",
+      "text": "मेरी जन्म तिथि 12/03/1992 है और पिन कोड 302001 है।",
+      "entities": [
+        {
+          "entity_type": "DOB",
+          "start": 15,
+          "end": 25
+        },
+        {
+          "entity_type": "PIN_CODE",
+          "start": 40,
+          "end": 46
+        }
+      ]
+    },
+    {
+      "id": "hi-neg-01",
+      "language": "hi",
+      "text": "आज का तापमान 32 डिग्री है और बैठक कल होगी।",
+      "entities": []
+    },
+    {
+      "id": "hl-01",
+      "language": "hinglish",
+      "text": "Mera naam Amit Kumar hai aur mera phone 9876543210 hai.",
+      "entities": [
+        {
+          "entity_type": "PERSON",
+          "start": 10,
+          "end": 20
+        },
+        {
+          "entity_type": "PHONE",
+          "start": 40,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "hl-02",
+      "language": "hinglish",
+      "text": "Bhai mera aadhaar 2345 6789 0124 aur email amit.k@example.com bhej raha hoon.",
+      "entities": [
+        {
+          "entity_type": "AADHAAR",
+          "start": 18,
+          "end": 32
+        },
+        {
+          "entity_type": "EMAIL",
+          "start": 43,
+          "end": 61
+        }
+      ]
+    },
+    {
+      "id": "hl-03",
+      "language": "hinglish",
+      "text": "Mera UPI amit@ybl hai aur main Delhi mein rehta hoon.",
+      "entities": [
+        {
+          "entity_type": "UPI",
+          "start": 9,
+          "end": 17
+        },
+        {
+          "entity_type": "LOCATION",
+          "start": 31,
+          "end": 36
+        }
+      ]
+    },
+    {
+      "id": "hl-04",
+      "language": "hinglish",
+      "text": "Mera PAN ABCPK5678L hai, PIN 110001, pata: Sector 18 Noida.",
+      "entities": [
+        {
+          "entity_type": "PAN",
+          "start": 9,
+          "end": 19
+        },
+        {
+          "entity_type": "PIN_CODE",
+          "start": 29,
+          "end": 35
+        },
+        {
+          "entity_type": "LOCATION",
+          "start": 53,
+          "end": 58
+        }
+      ]
+    },
+    {
+      "id": "hl-05",
+      "language": "hinglish",
+      "text": "Janam tithi 05/11/1998 aur khata 987654321012 hai.",
+      "entities": [
+        {
+          "entity_type": "DOB",
+          "start": 12,
+          "end": 22
+        },
+        {
+          "entity_type": "BANK_ACCOUNT",
+          "start": 33,
+          "end": 45
+        }
+      ]
+    },
+    {
+      "id": "hl-neg-01",
+      "language": "hinglish",
+      "text": "Kal milte hain office mein shaam ko chai pe.",
+      "entities": []
+    }
+  ]
+}
